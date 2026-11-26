@@ -1,5 +1,7 @@
 # Language Migration Skill
 
+**简体中文** | [English](README.en.md)
+
 面向编码 Agent 的通用编程语言迁移技能。用于给现有服务、库、CLI 或批处理任务做迁移方案、实施跨语言移植，或验收新旧实现的行为一致性。
 
 ## 安装
